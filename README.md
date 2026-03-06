@@ -1,4 +1,4 @@
-# A simple MERN stack application 
+# A simple MERN stack application Using Docker Compose.
 
 ### Create a network for the docker containers
 
